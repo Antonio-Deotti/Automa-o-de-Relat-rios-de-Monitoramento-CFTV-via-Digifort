@@ -26,7 +26,7 @@ A aplicação realiza as seguintes etapas automaticamente:
 ```text
 Projeto/
 │
-├── app_sem_ia.py
+├── app.py
 ├── comando_ia.py
 ├── template.docx
 ├── DBmosaicos.xlsx
@@ -167,7 +167,7 @@ Criar um arquivo `executar.bat`:
 ```bat
 cd /d "%~dp0"
 
-python app_sem_ia.py
+python app.py
 
 pause
 ```
